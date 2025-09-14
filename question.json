@@ -1,0 +1,23 @@
+{
+    "Easy": {
+        "questions1":{
+            "question": "What is the capital of France?",
+            "options": ["A) Berlin", "B) Madrid", "C) Paris", "D) Rome"],
+            "answer": "C"
+        }
+    },
+    "Hard":{
+        "questions2":{
+            "question": "What is 2 + 2?",
+            "options": ["A) 3", "B) 4", "C) 5", "D) 6"],
+            "answer": "B"
+        }
+    },
+    "Medium": {
+        "questions3":{
+        "question": "What is the largest planet in our solar system?",
+        "options": ["A) Earth", "B) Jupiter", "C) Mars", "D) Saturn"],
+        "answer": "B"
+        }
+    }
+}
